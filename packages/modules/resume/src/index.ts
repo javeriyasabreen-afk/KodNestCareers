@@ -1,0 +1,2 @@
+// resume module - stub
+export {};

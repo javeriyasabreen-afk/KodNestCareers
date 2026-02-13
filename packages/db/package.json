@@ -1,0 +1,13 @@
+{
+  "name": "@kodnest/db",
+  "version": "0.0.0",
+  "main": "./src/client.ts",
+  "types": "./src/client.ts",
+  "scripts": {
+    "db:generate": "prisma generate",
+    "db:migrate": "prisma migrate dev",
+    "db:push": "prisma db push"
+  },
+  "dependencies": {},
+  "devDependencies": {}
+}

@@ -1,0 +1,2 @@
+// Outbox - stub
+export {};

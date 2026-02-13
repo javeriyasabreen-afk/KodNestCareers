@@ -1,0 +1,2 @@
+// lib - stub
+export {};

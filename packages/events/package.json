@@ -1,0 +1,6 @@
+{
+  "name": "@kodnest/events",
+  "version": "0.0.0",
+  "main": "./src/outbox.ts",
+  "types": "./src/outbox.ts"
+}

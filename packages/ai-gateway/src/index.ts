@@ -1,0 +1,2 @@
+// AI gateway - stub
+export {};

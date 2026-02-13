@@ -1,0 +1,14 @@
+{
+  "name": "@kodnest/modules",
+  "version": "0.0.0",
+  "private": true,
+  "main": "./auth-profile/src/index.ts",
+  "exports": {
+    "./auth-profile": "./auth-profile/src/index.ts",
+    "./job-tracker": "./job-tracker/src/index.ts",
+    "./readiness": "./readiness/src/index.ts",
+    "./resume": "./resume/src/index.ts",
+    "./notifications": "./notifications/src/index.ts",
+    "./analytics": "./analytics/src/index.ts"
+  }
+}

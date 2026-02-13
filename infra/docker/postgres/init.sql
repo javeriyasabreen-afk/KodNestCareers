@@ -1,0 +1,2 @@
+-- KodNestCareers - Postgres init (stub)
+-- Extensions, roles, etc. TBD

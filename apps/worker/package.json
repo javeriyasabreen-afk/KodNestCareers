@@ -1,0 +1,13 @@
+{
+  "name": "@kodnest/worker",
+  "private": true,
+  "version": "0.0.0",
+  "scripts": {
+    "dev": "tsx watch src/main.ts",
+    "build": "tsc",
+    "start": "node dist/main.js",
+    "test": "vitest run"
+  },
+  "dependencies": {},
+  "devDependencies": {}
+}

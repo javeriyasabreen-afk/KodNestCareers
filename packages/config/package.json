@@ -1,0 +1,6 @@
+{
+  "name": "@kodnest/config",
+  "version": "0.0.0",
+  "main": "./src/env.ts",
+  "types": "./src/env.ts"
+}

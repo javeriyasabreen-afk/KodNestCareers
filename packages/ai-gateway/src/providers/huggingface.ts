@@ -1,0 +1,2 @@
+// HuggingFace provider - stub
+export {};
